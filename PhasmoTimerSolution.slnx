@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../PhasmoTimer/PhasmoTimer.csproj" />
+  <Project Path="../SteamVRUtilOverlay/SteamVROverlay/SteamVROverlay.csproj" />
+  <Project Path="FontLoader/FontLoader.csproj" />
+  <Project Path="SmudgeTimerGenerator/SmudgeTimerGenerator.csproj" />
+</Solution>
